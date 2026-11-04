@@ -35,8 +35,8 @@
   <link rel="canonical" href="https://tgts.in/">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="assets/tgt-logo.png">
+  <link rel="apple-touch-icon" href="assets/tgt-logo.png">
 
   <script>
     function toggleMenu() {
@@ -57,8 +57,8 @@
     "alternateName": "TGTS",
     "description": "Professional geotechnical testing laboratory providing soil testing, compaction testing, and material analysis services in Trivandrum, Kerala.",
     "url": "https://tgts.in",
-    "telephone": "+91-XXXXXXXXXX",
-    "email": "info@tgts.in",
+    "telephone": "+91-9447411568",
+    "email": "tgts.in@gmail.com",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Trivandrum",
@@ -73,7 +73,7 @@
     "openingHours": "Mo-Sa 09:00-18:00",
     "priceRange": "$$",
     "image": "https://tgts.in/assets/hero-lab.jpg",
-    "sameAs": [],
+    "sameAs": ["https://www.linkedin.com/company/tgtsolutions/"],
     "serviceType": ["Geotechnical Testing", "Soil Testing", "Material Testing", "Foundation Analysis"]
   }
   </script>
@@ -105,6 +105,23 @@
       color: #1c1c1c;
       background: var(--white);
       line-height: 1.6;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    :focus-visible {
+      outline: 3px solid #7ec8ff;
+      outline-offset: 3px;
     }
 
     /* ===== ANIMATIONS ===== */
@@ -1249,6 +1266,32 @@
       margin-top: 1.5rem;
     }
 
+    .contact-options {
+      display: flex;
+      gap: .75rem;
+      flex-wrap: wrap;
+      margin-top: .8rem;
+    }
+
+    .contact-option {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      padding: .55rem .85rem;
+      border: 1px solid var(--blue);
+      border-radius: 6px;
+      color: var(--blue);
+      background: var(--white);
+      text-decoration: none;
+      font-size: .88rem;
+      font-weight: 600;
+    }
+
+    .contact-option:hover {
+      background: var(--blue);
+      color: var(--white);
+    }
+
     form label {
       display: block;
       margin-bottom: 0.5rem;
@@ -1656,6 +1699,12 @@ footer {
   .map iframe {
     height: 180px;
   }
+
+  .trust-grid,
+  .process-grid,
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 @media (max-width: 480px) {
@@ -1692,6 +1741,12 @@ footer {
 
   .map iframe {
     height: 150px;
+  }
+
+  .trust-grid,
+  .process-grid,
+  .why-grid {
+    grid-template-columns: 1fr;
   }
 }
 /* ===== CLIENT LOGO SLIDER (PNG-FRIENDLY, NO BOX) ===== */
@@ -2190,6 +2245,237 @@ footer {
   }
 }
 
+/* ===== TRUST, PROCESS & FAQ ===== */
+.trust-strip {
+  background: #f7fbff;
+  border-bottom: 1px solid var(--light-blue);
+  padding: 1.4rem 1rem;
+}
+
+.trust-grid,
+.process-grid,
+.why-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.trust-grid {
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 1000px;
+  margin: auto;
+}
+
+.trust-item {
+  text-align: center;
+  padding: .5rem;
+}
+
+.trust-item i {
+  color: var(--blue);
+  font-size: 1.2rem;
+  margin-bottom: .35rem;
+}
+
+.trust-item strong {
+  display: block;
+  color: var(--blue);
+  font-size: 1rem;
+}
+
+.trust-item span {
+  display: block;
+  color: var(--gray);
+  font-size: .78rem;
+  margin-top: .15rem;
+}
+
+.why-section {
+  background: var(--white);
+}
+
+.why-grid {
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 1.7rem;
+}
+
+.why-card,
+.process-card {
+  border: 1px solid var(--light-blue);
+  border-radius: 10px;
+  padding: 1.35rem;
+  background: var(--white);
+  box-shadow: 0 5px 18px rgba(10,79,163,.06);
+}
+
+.why-card i,
+.process-number {
+  color: var(--blue);
+  font-size: 1.3rem;
+  margin-bottom: .7rem;
+}
+
+.why-card h4,
+.process-card h4 {
+  color: var(--blue);
+  margin-bottom: .4rem;
+  font-size: 1rem;
+}
+
+.why-card p,
+.process-card p {
+  font-size: .88rem;
+  line-height: 1.6;
+}
+
+.process-section {
+  background: var(--light-blue);
+}
+
+.process-grid {
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 1.7rem;
+}
+
+.process-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--blue);
+  color: white;
+  font-size: .85rem;
+  font-weight: 700;
+}
+
+.faq-list {
+  max-width: 900px;
+  margin: 1.5rem auto 0;
+}
+
+.faq-list details {
+  border-bottom: 1px solid #cfe0f7;
+  padding: .95rem 0;
+}
+
+.faq-list summary {
+  cursor: pointer;
+  color: var(--blue);
+  font-weight: 600;
+  padding-right: 1.5rem;
+}
+
+.faq-list p {
+  padding-top: .55rem;
+  font-size: .9rem;
+}
+
+@media (max-width: 768px) {
+  .trust-grid,
+  .process-grid,
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .trust-grid,
+  .process-grid,
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .trust-strip {
+    padding: 1rem .75rem;
+  }
+
+  .trust-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .55rem;
+  }
+
+  .trust-item {
+    min-width: 0;
+    padding: .45rem .25rem;
+  }
+
+  .trust-item i {
+    font-size: 1rem;
+  }
+
+  .trust-item strong {
+    font-size: .82rem;
+    line-height: 1.3;
+  }
+
+  .trust-item span {
+    font-size: .7rem;
+    line-height: 1.35;
+  }
+
+  .why-section,
+  .process-section,
+  .faq-section {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .why-grid,
+  .process-grid {
+    grid-template-columns: 1fr;
+    gap: .75rem;
+    margin-top: 1.2rem;
+  }
+
+  .why-card,
+  .process-card {
+    padding: 1rem;
+  }
+
+  .why-card h4,
+  .process-card h4 {
+    font-size: .95rem;
+  }
+
+  .why-card p,
+  .process-card p {
+    font-size: .84rem;
+  }
+
+  .faq-list {
+    margin-top: 1rem;
+  }
+
+  .faq-list details {
+    padding: .8rem 0;
+  }
+
+  .faq-list summary {
+    font-size: .9rem;
+    line-height: 1.45;
+  }
+
+  .faq-list p {
+    font-size: .84rem;
+    line-height: 1.55;
+  }
+
+  .contact-options {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: .6rem;
+  }
+
+  .contact-option {
+    justify-content: center;
+    width: 100%;
+    min-height: 44px;
+  }
+}
+
   </style>
 </head>
 
@@ -2269,6 +2555,31 @@ footer {
   </div>
 </section>
 
+<section class="trust-strip" aria-label="TGTS highlights">
+  <div class="trust-grid">
+    <div class="trust-item">
+      <i class="fas fa-flask" aria-hidden="true"></i>
+      <strong>Field &amp; Lab Services</strong>
+      <span>From investigation to reporting</span>
+    </div>
+    <div class="trust-item">
+      <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+      <strong>Kerala &amp; Tamil Nadu</strong>
+      <span>Project support across the region</span>
+    </div>
+    <div class="trust-item">
+      <i class="fas fa-certificate" aria-hidden="true"></i>
+      <strong>MSME Registered</strong>
+      <span>UDYAM-KL-12-0103982</span>
+    </div>
+    <div class="trust-item">
+      <i class="fas fa-clipboard-check" aria-hidden="true"></i>
+      <strong>Standards-Based Testing</strong>
+      <span>IS and ASTM protocols</span>
+    </div>
+  </div>
+</section>
+
   <!-- ===== GOOGLE MAPS RATING STRIP ===== -->
   <!-- UPDATE: Change the rating number (4.9), review count (18), and star fill below to match your live Google Maps listing -->
   <div class="gmaps-strip">
@@ -2311,16 +2622,16 @@ footer {
       <div class="client-logo-slider">
         <div class="client-logo-track">
           <!-- Add more logos as needed -->
-          <img src="assets/clients/kseb-logo.png" alt="Client 1" class="client-logo">
-          <img src="assets/clients/hll.png" alt="Client 3" class="client-logo">
-          <img src="assets/clients/cordial.png" alt="Client 1" class="client-logo">
-          <img src="assets/clients/kphcc.png" alt="Client 1" class="client-logo">
-          <img src="assets/clients/artech.png" alt="Client 1" class="client-logo">
-          <img src="assets/clients/maker.png" alt="Client 1" class="client-logo">
+          <img src="assets/clients/kseb-logo.png" alt="KSEB logo" class="client-logo">
+          <img src="assets/clients/hll.png" alt="HLL Lifecare logo" class="client-logo">
+          <img src="assets/clients/cordial.png" alt="Cordial logo" class="client-logo">
+          <img src="assets/clients/kphcc.png" alt="KPHCC logo" class="client-logo">
+          <img src="assets/clients/artech.png" alt="Artech logo" class="client-logo">
+          <img src="assets/clients/maker.png" alt="Maker logo" class="client-logo">
           <!-- Duplicate for seamless loop -->
-           <img src="assets/clients/kseb-logo.png" alt="Client 2" class="client-logo">
-           <img src="assets/clients/hll.png" alt="Client 3" class="client-logo">
-          <img src="assets/clients/cordial.png" alt="Client 1" class="client-logo">
+           <img src="assets/clients/kseb-logo.png" alt="KSEB logo" class="client-logo">
+           <img src="assets/clients/hll.png" alt="HLL Lifecare logo" class="client-logo">
+          <img src="assets/clients/cordial.png" alt="Cordial logo" class="client-logo">
         </div>
       </div>
     </div>
@@ -2363,7 +2674,7 @@ footer {
     <div id="more-facilities" class="facility-grid" style="display: none;">
       <!-- 4. Water Content -->
       <div class="facility-card">
-        <div class="facility-bg" style="background-image: url('assets/gallery/equipment1.jpeg');"></div>
+        <div class="facility-bg" style="background-image: url('assets/gallery/lab2.jpeg');"></div>
         <div class="facility-content">
             <i class="fas fa-temperature-high"></i>
             <h4>Sample Preparation and Testing</h4>
@@ -2439,6 +2750,29 @@ footer {
   </div>
 </section>
 
+<section class="why-section">
+  <div class="container">
+    <h3>Why Choose TGTS</h3>
+    <div class="why-grid">
+      <article class="why-card">
+        <i class="fas fa-user-tie" aria-hidden="true"></i>
+        <h4>Experienced Technical Guidance</h4>
+        <p>Work with an experienced geotechnical team that connects field observations, laboratory results, and practical engineering decisions.</p>
+      </article>
+      <article class="why-card">
+        <i class="fas fa-shield-alt" aria-hidden="true"></i>
+        <h4>Reliable, Traceable Results</h4>
+        <p>Samples, test procedures, and reporting are handled systematically to support safe and informed construction decisions.</p>
+      </article>
+      <article class="why-card">
+        <i class="fas fa-comments" aria-hidden="true"></i>
+        <h4>Clear Communication</h4>
+        <p>Receive practical guidance on the investigation scope, required testing, and next steps for your project.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section id="about" class="about">
   <div class="container">
     <h3>About TGTS</h3>
@@ -2492,8 +2826,8 @@ footer {
         <div class="works-card-body">
           <span class="works-card-tag">Annexure I</span>
           <h4>Projects via TGTS</h4>
-          <p>149 soil investigation projects conducted through M/s. Trivandrum Geotechnical Testing &amp; Solutions since April 2025.</p>
-          <span class="works-card-count">149 Projects</span>
+          <p>201 soil investigation projects conducted through M/s. Trivandrum Geotechnical Testing &amp; Solutions since April 2025.</p>
+          <span class="works-card-count">201 Projects</span>
         </div>
         <div class="works-card-arrow"><i class="fas fa-arrow-right"></i></div>
       </a>
@@ -2507,6 +2841,34 @@ footer {
         </div>
         <div class="works-card-arrow"><i class="fas fa-arrow-right"></i></div>
       </a>
+    </div>
+  </div>
+</section>
+
+<section class="process-section">
+  <div class="container">
+    <h3>How We Work</h3>
+    <div class="process-grid">
+      <article class="process-card">
+        <span class="process-number">1</span>
+        <h4>Understand Your Project</h4>
+        <p>We discuss the site, structure, location, and investigation requirements.</p>
+      </article>
+      <article class="process-card">
+        <span class="process-number">2</span>
+        <h4>Plan the Investigation</h4>
+        <p>We recommend a practical field and laboratory testing scope for the project.</p>
+      </article>
+      <article class="process-card">
+        <span class="process-number">3</span>
+        <h4>Test and Analyse</h4>
+        <p>Samples and field data are evaluated using appropriate testing procedures.</p>
+      </article>
+      <article class="process-card">
+        <span class="process-number">4</span>
+        <h4>Report and Advise</h4>
+        <p>We provide organized results and technical guidance for the next decision.</p>
+      </article>
     </div>
   </div>
 </section>
@@ -2537,7 +2899,7 @@ footer {
       <div class="team-card-container">
         <div class="team-card">
           <div class="team-card-front">
-            <img src="assets/team/arvee sir.jpeg" alt="Founder">
+            <img src="assets/team/arvee sir.jpeg" alt="Dr. Arvee Sujil Johnson, founder and geotechnical consultant">
             <h4>Dr. Arvee Sujil Jhonson</h4>
             <p class="designation">Geotechnical Consultant & Proprietor</p>
           </div>
@@ -2557,7 +2919,7 @@ footer {
       <div class="team-card-container">
         <div class="team-card">
           <div class="team-card-front">
-            <img src="assets/team/shabu sir.jpeg" alt="Lab Engineer">
+            <img src="assets/team/shabu sir.jpeg" alt="Mr. Shabu Roy R. V, engineer">
             <h4>Mr. Shabu Roy R. V</h4>
             <p class="designation">Engineer</p>
           </div>
@@ -2576,7 +2938,7 @@ footer {
       <div class="team-card-container">
         <div class="team-card">
           <div class="team-card-front">
-            <img src="assets/team/dj.jpg" alt="Lab Technician" class="shift-right">
+            <img src="assets/team/dj.jpg" alt="Mr. Druvajith Kalita, lab technician" class="shift-right">
             <h4>Mr. Druvajith Kalita</h4>
             <p class="designation">Lab Technician</p>
           </div>
@@ -2595,9 +2957,34 @@ footer {
   </div>
 </section>
 
+<section class="faq-section">
+  <div class="container">
+    <h3>Frequently Asked Questions</h3>
+    <div class="faq-list">
+      <details>
+        <summary>What information should I provide when requesting a soil test?</summary>
+        <p>Share the site location, type of proposed structure, number of floors, project stage, and any specific testing or reporting requirement.</p>
+      </details>
+      <details>
+        <summary>Do you provide both site investigation and laboratory testing?</summary>
+        <p>Yes. TGTS supports field investigation, soil sampling, in-situ testing, laboratory testing, data analysis, and soil investigation reporting.</p>
+      </details>
+      <details>
+        <summary>How do I schedule a site visit or appointment?</summary>
+        <p>Use the appointment form below, call us directly, or send a WhatsApp message with your project details. We will confirm the next steps.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 <section id="contact" class="contact">
   <div class="container">
     <h3>Contact / Book Appointment</h3>
+    <p>Tell us about your project and we will help you identify the appropriate investigation or testing scope.</p>
+    <div class="contact-options">
+      <a class="contact-option" href="tel:+919447411568"><i class="fas fa-phone" aria-hidden="true"></i> Call +91-9447411568</a>
+      <a class="contact-option" href="https://wa.me/919447411568" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp Us</a>
+    </div>
     <div class="form-success-message" id="formSuccessMessage">
       <i class="fas fa-check-circle"></i>
       <h4>Thank You!</h4>
@@ -2617,6 +3004,23 @@ footer {
       <div class="form-group">
         <label for="phone">Your Phone Number</label>
         <input type="tel" id="phone" name="phone" required>
+      </div>
+
+      <div class="form-group">
+        <label for="project-location">Project Location</label>
+        <input type="text" id="project-location" name="project_location" placeholder="City / district">
+      </div>
+
+      <div class="form-group">
+        <label for="service-required">Service Required</label>
+        <select id="service-required" name="service_required">
+          <option value="" selected>Select a service (optional)</option>
+          <option value="Field Investigation">Field Investigation</option>
+          <option value="Soil Testing">Soil Testing</option>
+          <option value="Compaction and Strength Testing">Compaction &amp; Strength Testing</option>
+          <option value="Rock Testing">Rock Testing</option>
+          <option value="Geotechnical Consultancy">Geotechnical Consultancy</option>
+        </select>
       </div>
       
       <div class="form-group">
@@ -2650,7 +3054,7 @@ footer {
       
       <input type="hidden" name="_subject" value="New Appointment Request - TGTS">
       <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://tgts.in/#contact?submitted=true">
+      <input type="hidden" name="_next" value="https://tgts.in/?submitted=true#contact">
       <button type="submit" class="submit">Submit</button>
     </form>
   </div>
@@ -2693,7 +3097,8 @@ footer {
           src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1000!2d76.96933635058039!3d8.517119665177033!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zOMKwMzEnMDEuNiJOIDc2wrA1OCcwOS42IkU!5e0!3m2!1sen!2sin!4v1706200000000"
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade"
-          allowfullscreen>
+          allowfullscreen
+          title="TGTS location on Google Maps">
         </iframe>
         <a href="https://maps.app.goo.gl/pRwXWqxgYVZm3nyK6" target="_blank" class="map-link">View on Google Maps</a>
       </div>
@@ -2704,11 +3109,10 @@ footer {
       <h4>Contact</h4>
       <p>
         Email: <a href="mailto:tgts.in@gmail.com">tgts.in@gmail.com</a><br>
-        Phone: +91-9447411568
+        Phone: <a href="tel:+919447411568">+91-9447411568</a>
       </p>
       <div class="social-links">
-        <a href="https://www.instagram.com/" target="_blank" class="instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="https://www.facebook.com/" target="_blank" class="facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://wa.me/919447411568" target="_blank" rel="noopener noreferrer" class="whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
         <a href="https://www.linkedin.com/company/tgtsolutions/" target="_blank" class="linkedin" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
       </div>
     </div>
@@ -2766,7 +3170,7 @@ footer {
   animateCursor();
 
   // Add hover effect on interactive elements
-  const hoverElements = document.querySelectorAll('a, button, .facility-card, .team-card, .gallery-grid img, input, textarea');
+  const hoverElements = document.querySelectorAll('a, button, .facility-card, .team-card, .gallery-grid img, input, textarea, select');
   hoverElements.forEach(el => {
     el.addEventListener('mouseenter', () => cursorFollower.classList.add('hover'));
     el.addEventListener('mouseleave', () => cursorFollower.classList.remove('hover'));
@@ -2972,6 +3376,11 @@ footer {
 
   const heroStats = document.querySelector('.hero-stats');
   if (heroStats) heroObserver.observe(heroStats);
+
+  const appointmentDate = document.getElementById('appointment-date');
+  if (appointmentDate) {
+    appointmentDate.min = new Date().toISOString().split('T')[0];
+  }
 
   // ===== FORM SUBMISSION SUCCESS MESSAGE =====
   const urlParams = new URLSearchParams(window.location.search);
